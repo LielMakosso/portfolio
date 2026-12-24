@@ -88,7 +88,7 @@ function ContactForm() {
         </label>
         <label className="text-sm font-semibold">
           E-mail
-          <input name="email" type="email" required autoComplete="email" placeholder="vous@exemple.com" className={field} />
+          <input name="email" type="email" required autoComplete="email" placeholder="liel@gmail.com" className={field} />
         </label>
       </div>
       <label className="block mt-4 text-sm font-semibold">
